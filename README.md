@@ -1,7 +1,7 @@
-![Image](https://imgur.com/rLzEMiq.png)  
+![Image](https://raw.githubusercontent.com/LazyFridayStudio/Rimworld-Mods-Images/main/Shared/rLzEMiq.png)  
 This mod introduces an expansive palette of **75 new skin colors** to *RimWorld*.
 
-![Image](https://imgur.com/Ag2bKfL.png)  
+![Image](https://raw.githubusercontent.com/LazyFridayStudio/Rimworld-Mods-Images/main/Shared/Ag2bKfL.png)  
 Adds new colours to:  
 - **Dirtmole**  
 - **Impid**  
@@ -9,15 +9,15 @@ Adds new colours to:
 - **Highmate**
 - **Starjack**
 
-![Image](https://imgur.com/dYkdrSs.png)  
-[![Image](https://imgur.com/5dUx060.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=3221929475)  
-[![Image](https://imgur.com/EiptVUB.png)](https://discord.gg/wzfYxfymjx)  
-![Image](https://imgur.com/L7QezrM.png)  
-[![Image](https://imgur.com/qjEcHtb.png)](https://steamcommunity.com/workshop/filedetails/?id=3221829785)
+![Image](https://raw.githubusercontent.com/LazyFridayStudio/Rimworld-Mods-Images/main/Shared/dYkdrSs.png)  
+[![Image](https://raw.githubusercontent.com/LazyFridayStudio/Rimworld-Mods-Images/main/Shared/5dUx060.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=3221929475)  
+[![Image](https://raw.githubusercontent.com/LazyFridayStudio/Rimworld-Mods-Images/main/Shared/EiptVUB.png)](https://discord.gg/wzfYxfymjx)  
+![Image](https://raw.githubusercontent.com/LazyFridayStudio/Rimworld-Mods-Images/main/Shared/L7QezrM.png)  
+[![Image](https://raw.githubusercontent.com/LazyFridayStudio/Rimworld-Mods-Images/main/Shared/qjEcHtb.png)](https://steamcommunity.com/workshop/filedetails/?id=3221829785)
 
-![Image](https://imgur.com/X9hU1W2.png)  
-![Image](https://imgur.com/2MXFikA.png)  
-[![Image](https://imgur.com/wqldLyd.png)](https://ko-fi.com/lazyfridaystudio)
+![Image](https://raw.githubusercontent.com/LazyFridayStudio/Rimworld-Mods-Images/main/Shared/X9hU1W2.png)  
+![Image](https://raw.githubusercontent.com/LazyFridayStudio/Rimworld-Mods-Images/main/Shared/2MXFikA.png)  
+[![Image](https://raw.githubusercontent.com/LazyFridayStudio/Rimworld-Mods-Images/main/Shared/wqldLyd.png)](https://ko-fi.com/lazyfridaystudio)
 
 **XML and Art by:** [Lazy Friday Studio](https://www.lazyfridaystudio.com)  
 *RimWorld* is owned by **Tynan Sylvester**.  
